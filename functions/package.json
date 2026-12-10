@@ -1,0 +1,7 @@
+{
+  "name": "unvote-functions",
+  "type": "module",
+  "scripts": { "serve": "firebase emulators:start --only functions", "deploy": "firebase deploy --only functions" },
+  "engines": { "node": "20" },
+  "dependencies": { "firebase-admin": "latest", "firebase-functions": "latest", "express": "latest" }
+}
